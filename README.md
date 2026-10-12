@@ -1,2 +1,2 @@
-# test-ArtBallCalc
-test
+# artball-calculator
+Артиллерийский баллистический калькулятор
