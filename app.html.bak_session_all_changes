@@ -1397,7 +1397,7 @@ const SECRET_KEY = SECRET_KEY_PART1 + SECRET_KEY_PART2;
 // ====================================================================
 
 const APP_PIN = '1945';
-const APP_VERSION = '8.8.53';
+const APP_VERSION = '8.8.54';
 
 // ====================================================================
 // ==================== ДАННЫЕ (ОСТАВЛЕНЫ ПУСТЫМИ) ===================
@@ -1411,7 +1411,7 @@ const APP_VERSION = '8.8.53';
 
 class UpdateManager {
     constructor() {
-        this.VERSION_URL = 'https://raw.githubusercontent.com/test-ArtBallCalc/artball-calculator/main/version.json';
+        this.VERSION_URL = 'https://raw.githubusercontent.com/chanatri1-stack/test-ArtBallCalc/main/version.json';
         this.CURRENT_VERSION = APP_VERSION;
     }
     
